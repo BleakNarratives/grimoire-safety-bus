@@ -45,7 +45,7 @@ working tree and the tests before changing anything.
 3. Do not overwrite WHO_DID_WHAT.md; append only.
 
 ## Notes for the next agent
-- Keys live in `~/.concierge/vault.json`. Never print them.
+- Keys live in the local key vault outside this repo. Never print them.
 - The Groq and Gemini paths need network. Tests must stay offline.
 - Judge prompt injection resistance is probabilistic. Keep the caveat.
 
