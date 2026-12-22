@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="banner.svg" alt="GRIMOIRE turd merger banner" width="900">
+  <img src="banner.svg" alt="GRIMOIRE safety bus banner" width="900">
 </p>
 
 <p align="center">
   <img src="demo.svg" alt="Animated merger results" width="760">
 </p>
 
-# turd-merger-tools — lean GRIMOIRE safety merger
+# grimoire-safety-bus — lean GRIMOIRE safety merger
 
 Stay lean. Read-only by default. Stdlib only. No network unless you pass `llm`.
 
