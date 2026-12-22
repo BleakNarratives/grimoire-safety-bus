@@ -1,5 +1,5 @@
 # ROADMAP INDEX — auto-map (turd-merger-tools/roadmap_map.py)
-# root: /home/bleaknarratives | files: 64
+# root: ~ | files: 64
 # Regen: python3 turd-merger-tools/roadmap_map.py --root . -o turd-merger-tools/ROADMAP_INDEX.md
 
 ## Totals: 292/573 checkboxes done across 64 roadmap files
